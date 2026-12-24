@@ -1,3 +1,5 @@
+![Uploading Screenshot 2026-12-24 at 8.01.32 PM.png…]()
+<img width="1470" height="945" alt="Screenshot 2026-12-24 at 7 58 27 PM" src="https://github.com/user-attachments/assets/467d55a0-fa3a-457b-bdcc-3c31a04e1205" />
 # ⌚ WatchVerse - AI-Powered E-commerce Platform
 
 WatchVerse is a premium watch e-commerce website featuring an integrated AI shopping assistant built with FastAPI, PostgreSQL, and Ollama.
