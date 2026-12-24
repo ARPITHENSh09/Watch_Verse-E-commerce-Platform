@@ -19,11 +19,11 @@ WatchVerse is a premium watch e-commerce website featuring an integrated AI shop
 ## 📸 Screenshots
 
 ### Home Page
-<img width="1920" alt="WatchVerse Home Page" src="img/home-page.jpg" />
+<img width="1920" alt="WatchVerse Home Page" src="/Users/knoxx/Documents/internship project/Watch_Verse-E-commerce-Platform/img/home-page.jpg" />
 
 
 ### AI Chatbot (Cart Update)
-<img width="1920" alt="WatchVerse AI Chatbot Cart Update" src="img/ai-chatbot-cart.jpg" />
+<img width="1920" alt="WatchVerse AI Chatbot Cart Update" src="/Users/knoxx/Documents/internship project/Watch_Verse-E-commerce-Platform/img/ai-chatbot-cart.jpg" />
 
 
 ## ⚙️ How to Run Locally
@@ -53,5 +53,6 @@ Open your browser and go to http://127.0.0.1:8000
 
 📌 Note
 The AI assistant uses a local Ollama model. For cloud deployments, the AI model may need to be swapped to a cloud API (like Groq) due to RAM limitations.
+
 
 
