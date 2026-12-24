@@ -19,11 +19,11 @@ WatchVerse is a premium watch e-commerce website featuring an integrated AI shop
 ## 📸 Screenshots
 
 ### Home Page
-<img width="1920" height="1080" alt="Screenshot (161)" src="https://github.com/user-attachments/assets/71570be8-37bb-4c81-93dd-990f7556dbb8" />
+<img width="1920" alt="WatchVerse Home Page" src="/Users/knoxx/Documents/internship project/Watch_Verse-E-commerce-Platform/img/home-page.jpg" />
 
 
 ### AI Chatbot (Cart Update)
-<img width="1920" height="1080" alt="Screenshot (167)" src="https://github.com/user-attachments/assets/8fb22ed0-9a44-4867-8517-dfa740c9c891" />
+<img width="1920" alt="WatchVerse AI Chatbot Cart Update" src="/Users/knoxx/Documents/internship project/Watch_Verse-E-commerce-Platform/img/ai-chatbot-cart.jpg" />
 
 
 ## ⚙️ How to Run Locally
