@@ -55,4 +55,3 @@ Open your browser and go to http://127.0.0.1:8000
 The AI assistant uses a local Ollama model. For cloud deployments, the AI model may need to be swapped to a cloud API (like Groq) due to RAM limitations.
 
 
-
